@@ -1,4 +1,3 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:ecommerce/services/firestore_db.dart';
 import 'package:ecommerce/ui/style/app_styles.dart';
 import 'package:flutter_bkash/flutter_bkash.dart';
@@ -25,8 +24,14 @@ class CheckoutController extends GetxController {
       if (result.trxId.isNotEmpty) {
         print(result.trxId);
         print(result);
-        FirestoreDB().order(result.trxId, result.paymentId,
-            result.merchantInvoiceNumber, result.customerMsisdn, result.executeTime, items, total);
+        FirestoreDB().order(
+            result.trxId,
+            result.paymentId,
+            result.merchantInvoiceNumber,
+            result.customerMsisdn,
+            result.executeTime,
+            items,
+            total);
         return Get.showSnackbar(AppStyles().successSnacBar(
             'Payment Successfull. Your Transaction ID is: ${result.trxId}'));
       }

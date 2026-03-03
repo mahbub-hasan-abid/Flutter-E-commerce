@@ -12,8 +12,8 @@ import '../../../business_logics/controllers/auth_controller.dart';
 
 class Login extends StatelessWidget {
   Login({super.key});
-  TextEditingController _emailController = TextEditingController();
-  TextEditingController _passwordController = TextEditingController();
+  final TextEditingController _emailController = TextEditingController();
+  final TextEditingController _passwordController = TextEditingController();
   final _formKey = GlobalKey<FormState>();
 
   @override

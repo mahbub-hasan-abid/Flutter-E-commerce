@@ -105,7 +105,7 @@ class Home extends StatelessWidget {
 }
 
 class DetailsScreen extends StatefulWidget {
-  Product data;
+  final Product data;
   DetailsScreen({super.key, required this.data});
 
   @override
@@ -143,8 +143,7 @@ class _DetailsScreenState extends State<DetailsScreen> {
                           title: widget.data.title);
                       if (snapshot.data!.docs.isEmpty) {
                         await FirestoreDB().addToFavourite(favouriteData);
-                        Get.find<FavoruiteController>()
-                            .fetch();
+                        Get.find<FavoruiteController>().fetch();
                       } else {
                         Get.showSnackbar(
                             AppStyles().failedSnacBar('Already Added'));

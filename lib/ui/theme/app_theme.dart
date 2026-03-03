@@ -12,7 +12,7 @@ class AppTheme {
             //   statusBarIconBrightness: Brightness.dark,
             // ),
             ),
-        tabBarTheme: const TabBarTheme(),
+        tabBarTheme: const TabBarThemeData(),
         textTheme: GoogleFonts.poppinsTextTheme(
           Theme.of(context).textTheme.apply(
                 bodyColor: Colors.black,
@@ -32,7 +32,7 @@ class AppTheme {
             //   statusBarIconBrightness: Brightness.light,
             // ),
             ),
-        tabBarTheme: const TabBarTheme(),
+        tabBarTheme: const TabBarThemeData(),
         textTheme: GoogleFonts.alefTextTheme(
           Theme.of(context).textTheme.apply(
                 bodyColor: Colors.white,

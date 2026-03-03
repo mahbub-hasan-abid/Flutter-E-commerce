@@ -9,7 +9,7 @@ import '../../../business_logics/controllers/auth_controller.dart';
 
 class ForgetPassword extends StatelessWidget {
   ForgetPassword({super.key});
-  TextEditingController _emailController = TextEditingController();
+  final TextEditingController _emailController = TextEditingController();
   final _formKey = GlobalKey<FormState>();
 
   @override

@@ -11,10 +11,10 @@ import 'package:get/get.dart';
 
 class Registration extends StatelessWidget {
   Registration({super.key});
-  TextEditingController _nameController = TextEditingController();
-  TextEditingController _emailController = TextEditingController();
-  TextEditingController _passwordController = TextEditingController();
-  RxBool _value = false.obs;
+  final TextEditingController _nameController = TextEditingController();
+  final TextEditingController _emailController = TextEditingController();
+  final TextEditingController _passwordController = TextEditingController();
+  final RxBool _value = false.obs;
   final _formKey = GlobalKey<FormState>();
   @override
   Widget build(BuildContext context) {
